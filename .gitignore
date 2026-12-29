@@ -1,0 +1,12 @@
+build*/
+cmake-build*/
+.qtcreator/
+*.user*
+*.autosave
+.vscode/
+.idea/
+*.exe
+*.o
+__pycache__/
+CMakeCache.txt
+CMakeFiles/
